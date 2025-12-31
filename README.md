@@ -63,8 +63,8 @@ High / Medium / Low Priority
 
 | Task | Accuracy | Notes |
 |------|----------|-------|
-| Category Classification | ~69% | Linear SVM with TF-IDF |
-| Priority Classification | ~84% | Logistic Regression with category context |
+| Category Classification | ~79% | Linear SVM with TF-IDF |
+| Priority Classification | ~87% | Logistic Regression with category context |
 
 ---
 
