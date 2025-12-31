@@ -51,8 +51,8 @@ High / Medium / Low Priority
 
 ## ⚡ Features
 
-- Predicts **complaint category** accurately (~69% accuracy)  
-- Predicts **priority/urgency** of complaints (~90% accuracy)  
+- Predicts **complaint category** accurately (~79% accuracy)  
+- Predicts **priority/urgency** of complaints (~87% accuracy)  
 - **Context-aware** priority prediction by using the category as input  
 - Rule-based priority label generation for training the model  
 - Saved models for easy deployment  
